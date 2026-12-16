@@ -1,0 +1,6 @@
+{
+  "name": "Ooops! — Neked is jár egy pillanat",
+  "description": "Az Ooops! hivatalos márkaoldala: CLASSIC, EVERYDAY és EXCELLENCE termékcsaládok, mindennapi inspirációk a Figyelem magamra · Figyelem másokra rovatból, valamint beépített tartalomszerkesztő.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
